@@ -25,4 +25,5 @@ All global lists are automatically synchronized across the bots in the network (
 
 ### Control commands
 
+<span id="configuration"></span>
 ## Configuration
