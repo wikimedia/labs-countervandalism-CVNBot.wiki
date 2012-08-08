@@ -20,6 +20,37 @@ All global lists are automatically synchronized across the bots in the network (
 ## Commands
 
 ### Info commands
+<table>
+<thead>
+ <tr>
+  <th>Command</th>
+  <th>Description</th>
+  <th>Example</th>
+ </tr>
+</thead>
+<tbody>
+ <tr>
+  <th>count</th>
+  <td>Finds out how many wikis each bot monitors, and each bot's version. You can issue this command to any networked bot to receive the same results</td>
+  <td><code>SampleBot count</code></td>
+ </tr>
+ <tr>
+  <th>status</th>
+  <td>When the last message was received from the source.</td>
+  <td><code>SampleBot status</code></td>
+ </tr>
+ <tr>
+  <th>config<br/>settings<br/>version</th>
+  <td>Version of the bot and the currently loaded configuration (2 lines).</td>
+  <td><code>SampleBot config</code></td>
+ </tr>
+ <tr>
+  <th>help</th>
+  <td>Link to this documentation page.</td>
+  <td><code>SampleBot help</code></td>
+ </tr>
+</tbody>
+</table>
 
 ### List commands
 
