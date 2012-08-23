@@ -18,6 +18,7 @@ All global lists are automatically synchronized across the bots in the network (
 * Article watchlists (CVP)
 
 ## Commands
+Only voiced users (aka `+`) can use these commands, with the exception of control commands which are restricted to operators only (aka `@`).
 
 ### Info commands
 <table>
@@ -31,7 +32,7 @@ All global lists are automatically synchronized across the bots in the network (
 <tbody>
  <tr>
   <th>count</th>
-  <td>Finds out how many wikis each bot monitors, and each bot's version. You can issue this command to any networked bot to receive the same results</td>
+  <td>Finds out how many wikis each bot monitors, and each bot's version. You can issue this command to any networked bot to receive the same results.</td>
   <td><code>SampleBot count</code></td>
  </tr>
  <tr>
@@ -40,9 +41,19 @@ All global lists are automatically synchronized across the bots in the network (
   <td><code>SampleBot status</code></td>
  </tr>
  <tr>
+  <th>list</th>
+  <td>Returns a list of all currently monitored wikis.</td>
+  <td><code>SampleBot list</code></td>
+ </tr>
+ <tr>
   <th>config<br/>settings<br/>version</th>
   <td>Version of the bot and the currently loaded configuration (2 lines).</td>
   <td><code>SampleBot config</code></td>
+ </tr>
+ <tr>
+  <th>bleep&nbsp;<em>wikiname</em></th>
+  <td>Finds out which bot monitors a particular project. You can issue this command to any networked bot to receive the same results.</td>
+  <td><code>SampleBot bleep en.wikipedia</code></td>
  </tr>
  <tr>
   <th>help</th>
@@ -53,8 +64,44 @@ All global lists are automatically synchronized across the bots in the network (
 </table>
 
 ### List commands
+<table>
+<thead>
+ <tr>
+  <th>Command</th>
+  <th>Description</th>
+  <th>Example</th>
+ </tr>
+</thead>
+<tbody>
+ <tr>
+  <th>bl&nbsp;<em>action</em>&nbsp;<em>user</em>&nbsp;<em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
+  <td>Adds, deletes, or shows an item on the global blacklist.</td>
+  <td><code>SampleBot bl add 80.10.20.123</code><br/><code>SampleBot bl add John</code><br/><code>SampleBot bl add John r=Vandalism on nl.wikipedia</code></td>
+ </tr>
+</tbody>
+</table>
+#### Duration ####
+The duration is measured in number of hours. `x=24` will make the entry active for 24 hours (1 day). In all list commands a duration value of `0` is used to indicate that the entry should be active indefinitely (until it is changed or removed). Otherwise the entry will expire (removed from the database) after the set duration.
+
+The default duration is `0` for all lists, except for blacklist where the entries expire after a duration of 744 hours by default (31 days). 
 
 ### Control commands
+<table>
+<thead>
+ <tr>
+  <th>Command</th>
+  <th>Description</th>
+  <th>Example</th>
+ </tr>
+</thead>
+<tbody>
+ <tr>
+  <th>quit</th>
+  <td>Quits the bot.</td>
+  <td><code>SampleBot quit</code></td>
+ </tr>
+</tbody>
+</table>
 
 <span id="configuration"></span>
 ## Configuration
