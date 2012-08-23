@@ -100,6 +100,21 @@ The default duration is `0` for all lists, except for blacklist where the entrie
   <td>Quits the bot.</td>
   <td><code>SampleBot quit</code></td>
  </tr>
+ <tr>
+  <th>restart</th>
+  <td>Restarts the bot.</td>
+  <td><code>SampleBot restart</code></td>
+ </tr>
+ <tr>
+  <th>msgs</th>
+  <td>Rebuilds message cache from the Console.msgs file. Only necessary when the file has changed. This automatically hapends on restart, so only use it if the messages file has changed while the bot is running without, and want the bot to start using the new version without restarting it.</td>
+  <td><code>SampleBot msgs</code></td>
+ </tr>
+ <tr>
+  <th>reload&nbsp;<em>wikiname</em></th>
+  <td>Rebuilds wiki cache from the wiki over HTTP. Use this if any of the log entry message templates have changed (either by MediaWiki software update or due to a local override by the wiki administrators).</td>
+  <td><code>SampleBot reload en.wikipedia</code></td>
+ </tr>
 </tbody>
 </table>
 
