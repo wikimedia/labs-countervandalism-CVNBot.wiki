@@ -120,3 +120,13 @@ The default duration is `0` for all lists, except for blacklist where the entrie
 
 <span id="configuration"></span>
 ## Configuration
+
+<span id="install"></span>
+## Installation
+Depending on whether you're running from a pre-compiled download or building from source, you'll have to follow the [Build](https://github.com/countervandalism/CVNBot#build) procedure first. If you built from source, the bot directory is in `src/CVNBot/bin/Debug`.
+
+1. Extract the files to a directory on your computer named after the bot (ie. `/home/cvn/bots/MyRCbot`)
+1. Copy `SWMTBot-sample.ini` to `SWMTBot.ini`
+1. Edit `SWMTBot.ini`: Set at least `botnick`, `botpass` (NickServ login) and `restartarg` (mono + full path to the .exe file)
+1. Chmod the files 644 (except the .exe file 755, and the ini file 600).
+1. You can now start the start the bot by running `mono SWMTBot.exe` from the `MyRCbot` directory.<br/>The bot will join the specified `feedchannel` on `irc.freenode.org` (by default: `#cvn-sandbox`).
