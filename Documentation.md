@@ -17,6 +17,7 @@ All global lists are automatically synchronized across the bots in the network (
 * Lists of bots (BOTS)
 * Article watchlists (CVP)
 
+<span id="commands"></span>
 ## Commands
 Only voiced users (aka `+`) can use these commands, with the exception of control commands which are restricted to operators only (aka `@`).
 
