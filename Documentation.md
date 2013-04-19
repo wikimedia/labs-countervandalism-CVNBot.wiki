@@ -76,8 +76,18 @@ Only voiced users (aka `+`) can use these commands, with the exception of contro
 <tbody>
  <tr>
   <th>bl&nbsp;<em>action</em>&nbsp;<em>user</em>&nbsp;<em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
-  <td>Adds, deletes, or shows an item on the global blacklist.</td>
-  <td><code>SampleBot bl add 80.10.20.123</code><br/><code>SampleBot bl add John</code><br/><code>SampleBot bl add John r=Vandalism on nl.wikipedia</code></td>
+  <td>Add (<code>add</code>), delete (<code>del</code>), or show (<code>show</code>) an item on the global blacklist.</td>
+  <td><code>SampleBot bl add 80.10.20.123</code><br/><code>SampleBot bl del MrVandal</code><br/><code>SampleBot bl add MrVandal r=Vandalism on nl.wikipedia</code></td>
+ </tr>
+ <tr>
+  <th>gl&nbsp;del&nbsp;<em>user</em></th>
+  <td>Delete an item from the (global) greylist.</td>
+  <td><code>SampleBot gl del MrVandal</code></td>
+ </tr>
+ <tr>
+  <th>wl&nbsp;<em>action</em>&nbsp;<em>user</em>&nbsp;<em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
+  <td>Add (<code>add</code>), delete (<code>del</code>), or show (<code>show</code>) an item on the global whitelist.</td>
+  <td><code>SampleBot wl add MrGood</code><br/><code>SampleBot wl del 80.10.20.123</code><br/><code>SampleBot bl add Krinkle r=Patroller on common.wikimedia</code></td>
  </tr>
 </tbody>
 </table>
