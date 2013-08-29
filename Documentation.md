@@ -32,19 +32,9 @@ Only voiced users (aka `+`) can use these commands, with the exception of contro
 </thead>
 <tbody>
  <tr>
-  <th>count</th>
-  <td>Finds out how many wikis each bot monitors, and each bot's version. You can issue this command to any networked bot to receive the same results.</td>
-  <td><code>SampleBot count</code></td>
- </tr>
- <tr>
   <th>status</th>
   <td>When the last message was received from the source.</td>
   <td><code>SampleBot status</code></td>
- </tr>
- <tr>
-  <th>list</th>
-  <td>Returns a list of all currently monitored wikis.</td>
-  <td><code>SampleBot list</code></td>
  </tr>
  <tr>
   <th>config<br/>settings<br/>version</th>
@@ -55,6 +45,16 @@ Only voiced users (aka `+`) can use these commands, with the exception of contro
   <th>bleep&nbsp;<em>wikiname</em></th>
   <td>Finds out which bot monitors a particular project. You can issue this command to any networked bot to receive the same results.</td>
   <td><code>SampleBot bleep en.wikipedia</code></td>
+ </tr>
+ <tr>
+  <th>count</th>
+  <td>Finds out how many wikis each bot monitors, and each bot's version. You can issue this command to any networked bot to receive the same results.</td>
+  <td><code>SampleBot count</code></td>
+ </tr>
+ <tr>
+  <th>list</th>
+  <td>Returns a list of all currently monitored wikis.</td>
+  <td><code>SampleBot list</code></td>
  </tr>
  <tr>
   <th>help</th>
@@ -75,9 +75,9 @@ Only voiced users (aka `+`) can use these commands, with the exception of contro
 </thead>
 <tbody>
  <tr>
-  <th>bl&nbsp;<em>action</em>&nbsp;<em>user</em>&nbsp;<em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
+  <th>bl&nbsp;<em>action</em>&nbsp;<em>user</em> <em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
   <td>Add (<code>add</code>), delete (<code>del</code>), or show (<code>show</code>) an item on the global blacklist.</td>
-  <td><code>SampleBot bl add 80.10.20.123</code><br/><code>SampleBot bl del MrVandal</code><br/><code>SampleBot bl add MrVandal r=Vandalism on nl.wikipedia</code></td>
+  <td><code>SampleBot bl add 80.10.20.123</code><br/><code>SampleBot bl del MrVandal</code><br/><code>SampleBot bl add MrVandal r=Vandal on nl.wikipedia</code></td>
  </tr>
  <tr>
   <th>gl&nbsp;del&nbsp;<em>user</em></th>
@@ -85,9 +85,18 @@ Only voiced users (aka `+`) can use these commands, with the exception of contro
   <td><code>SampleBot gl del MrVandal</code></td>
  </tr>
  <tr>
-  <th>wl&nbsp;<em>action</em>&nbsp;<em>user</em>&nbsp;<em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
-  <td>Add (<code>add</code>), delete (<code>del</code>), or show (<code>show</code>) an item on the global whitelist.</td>
-  <td><code>SampleBot wl add MrGood</code><br/><code>SampleBot wl del 80.10.20.123</code><br/><code>SampleBot bl add Krinkle r=Patroller on common.wikimedia</code></td>
+  <th>wl&nbsp;<em>action</em>&nbsp;<em>user</em> <em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
+  <td>Add, delete, or show an item on the global whitelist.</td>
+  <td><em>Same as <code>bl</code></em></td>
+ <tr>
+  <th>al&nbsp;<em>action</em>&nbsp;<em>user</em>&nbsp;<em>p=wikiname</em> <em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
+  <td>Add, delete, or show an item on the admin list for a particular wiki.</td>
+  <td><code>SampleBot al add MrGood p=en.wikipedia</code></td>
+ </tr>
+ <tr>
+  <th>bots&nbsp;<em>action</em>&nbsp;<em>user</em>&nbsp;<em>p=wikiname</em> <em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
+  <td>Add, delete, or show an item on the bot list for a particular wiki.</td>
+  <td><em>Same as <code>al</code></em></td>
  </tr>
 </tbody>
 </table>
@@ -106,10 +115,23 @@ The default duration is `0` for all lists, except for blacklist where the entrie
  </tr>
 </thead>
 <tbody>
+  <th>quit</th>
+  <td>Quits the bot.</td>
+  <td><code>SampleBot quit</code></td>
+ </tr>
+  <th>restart</th>
+  <td>Restarts the bot.</td>
+  <td><code>SampleBot restart</code></td>
+ </tr>
  <tr>
-  <th>msgs</th>
-  <td>Rebuilds message cache from the Console.msgs file. Only necessary when the file has changed. This automatically hapends on restart, so only use it if the messages file has changed while the bot is running without, and want the bot to start using the new version without restarting it.</td>
-  <td><code>SampleBot msgs</code></td>
+  <th>load&nbsp;<em>wikiname</em>&nbsp;<em>[interwiki]</em></th>
+  <td>Add a wiki to the monitor.</td>
+  <td><code>SampleBot load en.wikipedia</code><br/><code>SampleBot load meta.wikimedia m:</code><br/><code>SampleBot load nl.wikimedia nl:chapter:</code><br/><code>SampleBot load sv.wikiquote q:sv:</code></td>
+ </tr>
+ <tr>
+  <th>drop&nbsp;<em>wikiname</em></th>
+  <td>Removes a wiki from the monitor.</td>
+  <td><code>SampleBot drop en.wikipedia</code></td>
  </tr>
  <tr>
   <th>msgs</th>
@@ -142,10 +164,6 @@ The default duration is `0` for all lists, except for blacklist where the entrie
   <td><code>SampleBot batchgetusers</code></td>
  </tr>
  <tr>
-  <th>quit</th>
-  <td>Quits the bot.</td>
-  <td><code>SampleBot quit</code></td>
- </tr>
 </tbody>
 </table>
 
