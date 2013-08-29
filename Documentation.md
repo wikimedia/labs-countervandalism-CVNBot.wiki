@@ -115,10 +115,12 @@ The default duration is `0` for all lists, except for blacklist where the entrie
  </tr>
 </thead>
 <tbody>
+ <tr>
   <th>quit</th>
   <td>Quits the bot.</td>
   <td><code>SampleBot quit</code></td>
  </tr>
+ <tr>
   <th>restart</th>
   <td>Restarts the bot.</td>
   <td><code>SampleBot restart</code></td>
