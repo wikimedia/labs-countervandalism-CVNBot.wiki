@@ -27,39 +27,37 @@ Only voiced users (aka `+`) can use these commands, with the exception of contro
  <tr>
   <th>Command</th>
   <th>Description</th>
-  <th>Example</th>
  </tr>
 </thead>
 <tbody>
  <tr>
   <th>status</th>
-  <td>When the last message was received from the source.</td>
-  <td><code>SampleBot status</code></td>
+  <td>When the last message was received from the source.<br/>
+  <code>SampleBot status</code></td>
  </tr>
  <tr>
   <th>config<br/>settings<br/>version</th>
-  <td>Version of the bot and the currently loaded configuration (2 lines).</td>
-  <td><code>SampleBot config</code></td>
+  <td>Version of the bot and the currently loaded configuration (2 lines).<br/><code>SampleBot config</code></td>
  </tr>
  <tr>
-  <th>bleep&nbsp;<em>wikiname</em></th>
-  <td>Finds out which bot monitors a particular project. You can issue this command to any networked bot to receive the same results.</td>
-  <td><code>SampleBot bleep en.wikipedia</code></td>
+  <th>bleep <em>wikiname</em></th>
+  <td>Finds out which bot monitors a particular project. You can issue this command to any networked bot to receive the same results.<br/>
+  <code>SampleBot bleep en.wikipedia</code></td>
  </tr>
  <tr>
   <th>count</th>
-  <td>Finds out how many wikis each bot monitors, and each bot's version. You can issue this command to any networked bot to receive the same results.</td>
-  <td><code>SampleBot count</code></td>
+  <td>Finds out how many wikis each bot monitors, and each bot's version. You can issue this command to any networked bot to receive the same results.<br/>
+  <code>SampleBot count</code></td>
  </tr>
  <tr>
   <th>list</th>
-  <td>Returns a list of all currently monitored wikis.</td>
-  <td><code>SampleBot list</code></td>
+  <td>Returns a list of all currently monitored wikis.<br/>
+  <code>SampleBot list</code></td>
  </tr>
  <tr>
   <th>help</th>
-  <td>Link to this documentation page.</td>
-  <td><code>SampleBot help</code></td>
+  <td>Link to this documentation page.<br/>
+  <code>SampleBot help</code></td>
  </tr>
 </tbody>
 </table>
@@ -70,40 +68,41 @@ Only voiced users (aka `+`) can use these commands, with the exception of contro
  <tr>
   <th>Command</th>
   <th>Description</th>
-  <th>Example</th>
  </tr>
 </thead>
 <tbody>
  <tr>
-  <th>bl&nbsp;<em>action</em>&nbsp;<em>user</em> <em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
-  <td>Add (<code>add</code>), delete (<code>del</code>), or show (<code>show</code>) an item on the global blacklist.</td>
-  <td><code>SampleBot bl add 80.10.20.123</code><br/><code>SampleBot bl del MrVandal</code><br/><code>SampleBot bl add MrVandal r=Vandal on nl.wikipedia</code></td>
+  <th>bl <em>action</em> <em>user</em> <em>[x=duration]</em> <em>[r=reason]</em></th>
+  <td>Add (<code>add</code>), delete (<code>del</code>), or show (<code>show</code>) an item on the global blacklist.<br/>
+  <code>SampleBot bl add 80.10.20.123</code><br/>
+  <code>SampleBot bl del MrVandal</code><br/>
+  <code>SampleBot bl add MrVandal r=Vandal on nl.wikipedia</code></td>
  </tr>
  <tr>
-  <th>gl&nbsp;del&nbsp;<em>user</em></th>
-  <td>Delete an item from the (global) greylist.</td>
-  <td><code>SampleBot gl del MrVandal</code></td>
+  <th>gl del <em>user</em></th>
+  <td>Delete an item from the (global) greylist.<br/>
+  <code>SampleBot gl del MrVandal</code></td>
  </tr>
  <tr>
-  <th>wl&nbsp;<em>action</em>&nbsp;<em>user</em> <em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
-  <td>Add, delete, or show an item on the global whitelist.</td>
-  <td><em>Same as <code>bl</code></em></td>
+  <th>wl <em>action</em> <em>user</em> <em>[x=duration]</em> <em>[r=reason]</em></th>
+  <td>Add, delete, or show an item on the global whitelist.<br/>
+  <em>Same as <code>bl</code></em></td>
  <tr>
-  <th>al&nbsp;<em>action</em>&nbsp;<em>user</em>&nbsp;<em>p=wikiname</em> <em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
-  <td>Add, delete, or show an item on the admin list for a particular wiki.</td>
-  <td><code>SampleBot al add MrGood p=en.wikipedia</code></td>
+  <th>al <em>action</em> <em>user</em> <em>p=wikiname</em> <em>[x=duration]</em> <em>[r=reason]</em></th>
+  <td>Add, delete, or show an item on the admin list for a particular wiki.<br/>
+  <code>SampleBot al add MrGood p=en.wikipedia</code></td>
  </tr>
  <tr>
-  <th>bots&nbsp;<em>action</em>&nbsp;<em>user</em>&nbsp;<em>p=wikiname</em> <em>[x=duration]</em>&nbsp;<em>[r=reason]</em></th>
-  <td>Add, delete, or show an item on the bot list for a particular wiki.</td>
-  <td><em>Same as <code>al</code></em></td>
+  <th>bots <em>action</em> <em>user</em> <em>p=wikiname</em> <em>[x=duration]</em> <em>[r=reason]</em></th>
+  <td>Add, delete, or show an item on the bot list for a particular wiki.<br/>
+  <em>Same as <code>al</code></em></td>
  </tr>
 </tbody>
 </table>
 #### Duration ####
 The duration is measured in number of hours. `x=24` will make the entry active for 24 hours (1 day). In all list commands a duration value of `0` is used to indicate that the entry should be active indefinitely (until it is changed or removed). Otherwise the entry will expire (removed from the database) after the set duration.
 
-The default duration is `0` for all lists, except for blacklist where the entries expire after a duration of 744 hours by default (31 days). 
+The default duration is `0` for all lists, except for blacklist where the entries expire after a duration of 744 hours by default (31 days).
 
 ### Control commands
 <table>
@@ -111,59 +110,58 @@ The default duration is `0` for all lists, except for blacklist where the entrie
  <tr>
   <th>Command</th>
   <th>Description</th>
-  <th>Example</th>
  </tr>
 </thead>
 <tbody>
  <tr>
   <th>quit</th>
-  <td>Quits the bot.</td>
-  <td><code>SampleBot quit</code></td>
+  <td>Quits the bot.<br/>
+  <code>SampleBot quit</code></td>
  </tr>
  <tr>
   <th>restart</th>
-  <td>Restarts the bot.</td>
-  <td><code>SampleBot restart</code></td>
+  <td>Restarts the bot.<br/>
+  <code>SampleBot restart</code></td>
  </tr>
  <tr>
-  <th>load&nbsp;<em>wikiname</em>&nbsp;<em>[interwiki]</em></th>
-  <td>Add a wiki to the monitor.</td>
-  <td><code>SampleBot load en.wikipedia</code><br/><code>SampleBot load meta.wikimedia m:</code><br/><code>SampleBot load nl.wikimedia nl:chapter:</code><br/><code>SampleBot&nbsp;load&nbsp;sv.wikiquote&nbsp;q:sv:</code></td>
+  <th>load <em>wikiname</em> <em>[interwiki]</em></th>
+  <td>Add a wiki to the monitor.<br/>
+  <code>SampleBot load en.wikipedia</code><br/><code>SampleBot load meta.wikimedia m:</code><br/><code>SampleBot load nl.wikimedia nl:chapter:</code><br/><code>SampleBot load sv.wikiquote q:sv:</code></td>
  </tr>
  <tr>
-  <th>drop&nbsp;<em>wikiname</em></th>
-  <td>Removes a wiki from the monitor.</td>
-  <td><code>SampleBot drop en.wikipedia</code></td>
+  <th>drop <em>wikiname</em></th>
+  <td>Removes a wiki from the monitor.<br/>
+  <code>SampleBot drop en.wikipedia</code></td>
  </tr>
  <tr>
   <th>msgs</th>
-  <td>Rebuilds message cache from the Console.msgs file. Only necessary when the file has changed. This automatically hapends on restart, so only use it if the messages file has changed while the bot is running without, and want the bot to start using the new version without restarting it.</td>
-  <td><code>SampleBot msgs</code></td>
+  <td>Rebuilds message cache from the Console.msgs file. Only necessary when the file has changed. This automatically hapends on restart, so only use it if the messages file has changed while the bot is running without, and want the bot to start using the new version without restarting it.<br/>
+  <code>SampleBot msgs</code></td>
  </tr>
  <tr>
-  <th>reload&nbsp;<em>wikiname</em></th>
-  <td>Rebuilds wiki cache from the wiki over HTTP. Use this if any of the log entry message templates have changed (either by MediaWiki software update or due to a local override by the wiki administrators).</td>
-  <td><code>SampleBot reload en.wikipedia</code></td>
+  <th>reload <em>wikiname</em></th>
+  <td>Rebuilds wiki cache from the wiki over HTTP. Use this if any of the log entry message templates have changed (either by MediaWiki software update or due to a local override by the wiki administrators).<br/>
+  <code>SampleBot reload en.wikipedia</code></td>
  </tr>
  <tr>
   <th>batchreload</th>
-  <td></td>
-  <td><code>SampleBot batchreload</code></td>
+  <td><br/>
+  <code>SampleBot batchreload</code></td>
  </tr>
  <tr>
-  <th>getadmins&nbsp;<em>wikiname</em></th>
-  <td></td>
-  <td><code>SampleBot getadmins en.wikipedia</code></td>
+  <th>getadmins <em>wikiname</em></th>
+  <td><br/>
+  <code>SampleBot getadmins en.wikipedia</code></td>
  </tr>
  <tr>
-  <th>getbots&nbsp;<em>wikiname</em></th>
-  <td></td>
-  <td><code>SampleBot getbots en.wikipedia</code></td>
+  <th>getbots <em>wikiname</em></th>
+  <td><br/>
+  <code>SampleBot getbots en.wikipedia</code></td>
  </tr>
  <tr>
   <th>batchgetusers</th>
-  <td></td>
-  <td><code>SampleBot batchgetusers</code></td>
+  <td><br/>
+  <code>SampleBot batchgetusers</code></td>
  </tr>
  <tr>
 </tbody>
