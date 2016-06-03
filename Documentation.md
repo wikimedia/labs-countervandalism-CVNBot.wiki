@@ -128,7 +128,7 @@ The default duration is `0` for all lists, except for blacklist where the entrie
  <tr>
   <th>load&nbsp;<em>wikiname</em>&nbsp;<em>[interwiki]</em></th>
   <td>Add a wiki to the monitor.</td>
-  <td><code>SampleBot&nbsp;load&nbsp;en.wikipedia</code><br/><code>SampleBot load meta.wikimedia m:</code><br/><code>SampleBot load nl.wikimedia nl:chapter:</code><br/><code>SampleBot load sv.wikiquote q:sv:</code></td>
+  <td><code>SampleBot load en.wikipedia</code><br/><code>SampleBot load meta.wikimedia m:</code><br/><code>SampleBot load nl.wikimedia nl:chapter:</code><br/><code>SampleBot&nbsp;load&nbsp;sv.wikiquote&nbsp;q:sv:</code></td>
  </tr>
  <tr>
   <th>drop&nbsp;<em>wikiname</em></th>
