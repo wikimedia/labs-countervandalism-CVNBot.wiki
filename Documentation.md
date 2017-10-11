@@ -99,6 +99,7 @@ Only voiced users (aka `+`) can use these commands, with the exception of contro
  </tr>
 </tbody>
 </table>
+
 #### Duration ####
 The duration is measured in number of hours. `x=24` will make the entry active for 24 hours (1 day). In all list commands a duration value of `0` is used to indicate that the entry should be active indefinitely (until it is changed or removed). Otherwise the entry will expire (removed from the database) after the set duration.
 
