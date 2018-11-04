@@ -6,7 +6,7 @@ Depending on whether you're running from a pre-compiled download or building fro
 1. Copy `CVNBot-sample.ini` to `CVNBot.ini`
 1. Edit `CVNBot.ini`: Set at least `botnick`, `botpass` (NickServ login) and `restartarg` (mono + full path to the .exe file)
 1. For personal use, chmod the files 644 (except the .exe file 755, and the ini file 600). For organisation use (e.g. Countervandalism Network), chmod the files 664 (except the .exe 775, and the ini file 660). For organisation use, also make sure the files are all owned by the correct group (e.g. `cvn.cvnservice`)
-1. You can now start the start the bot by running `mono CVNBot.exe` from the `MyRCbot` directory.<br/>The bot will join the specified `feedchannel` on `irc.freenode.org` (by default: `#cvn-sandbox`).
+1. You can now start the start the bot by running `mono CVNBot.exe` from the `MyRCbot` directory.<br/>The bot will join the specified `feedchannel` on `chat.freenode.net` (by default: `#cvn-sandbox`).
 
 ## Upgrade
 * [Build](https://github.com/countervandalism/CVNBot#build) from source.
