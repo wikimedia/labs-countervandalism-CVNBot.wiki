@@ -3,7 +3,7 @@
 
 1. Compile the code and build the executable for `Release` configuration (not `Debug`), by running the following command:
 
-   `xbuild src/CVNBot.sln /p:Configuration=Release`
+   `msbuild src/CVNBot.sln /p:Configuration=Release`
 
     This command creates files in the output directory at `src/CVNBot/bin/Release`. (See also [Build](https://github.com/countervandalism/CVNBot#build).)
 1.  Create a directory for your bot, and move the contents of `src/CVNBot/bin/Release` to it.
