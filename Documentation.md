@@ -173,4 +173,4 @@ The default duration is `0` for all lists, except for blacklist where the entrie
 
 <span id="install"></span><span id="upgrade"></span>
 ## Installation
-See [Home#Installation](https://github.com/countervandalism/CVNBot/wiki#installation) and [Home#Upgrade](https://github.com/countervandalism/CVNBot/wiki#upgrade).
+See [docs/install: Install and Upgrade](https://github.com/countervandalism/CVNBot/blob/master/docs/install.md).
