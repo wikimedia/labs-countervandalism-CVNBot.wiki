@@ -130,9 +130,14 @@ The default duration is `0` for all lists, except for blacklist where the entrie
   <code>SampleBot load en.wikipedia</code><br/><code>SampleBot load meta.wikimedia m:</code><br/><code>SampleBot load nl.wikimedia nl:chapter:</code><br/><code>SampleBot load sv.wikiquote q:sv:</code></td>
  </tr>
  <tr>
-  <th>drop <em>wikiname</em></th>
-  <td>Removes a wiki from the monitor.<br/>
+  <th>drop <em>wikiname</em></th>
+  <td>Stop monitoring a wiki.<br/>
   <code>SampleBot drop en.wikipedia</code></td>
+ </tr>
+ <tr>
+  <th>purge <em>wikiname</em></th>
+  <td>Removes all user list information in the database pertaining to this wiki.<br/>
+  <code>SampleBot purge en.wikipedia</code></td>
  </tr>
  <tr>
   <th>msgs</th>
